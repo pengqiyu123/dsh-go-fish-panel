@@ -1,6 +1,6 @@
 {
   "name": "local-fish-panel",
-  "version": "0.4.1",
+  "version": "0.5.0",
   "private": true,
   "type": "module",
   "main": "lib/index.js",
@@ -26,6 +26,35 @@
           "title": "鱼·观测台",
           "icon": "heart",
           "placement": [
+            "session.tab",
+            "features",
+            "plugin"
+          ]
+        },
+        {
+          "id": "fish-life",
+          "title": "鱼·生活",
+          "icon": "heart",
+          "placement": [
+            "features",
+            "plugin"
+          ]
+        },
+        {
+          "id": "fish-settings",
+          "title": "鱼·设置",
+          "icon": "settings",
+          "placement": [
+            "features",
+            "plugin"
+          ]
+        },
+        {
+          "id": "fish-data",
+          "title": "鱼·数据",
+          "icon": "chart",
+          "placement": [
+            "features",
             "plugin"
           ]
         }
